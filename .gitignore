@@ -163,4 +163,7 @@ cython_debug/
 
 .DS_STORE
 *.pt
+# Keep the lightweight compatibility symlink; its model target stays ignored
+# under the repository-level checkpoint/ directory.
+!sharp_2572gikvuh.pt
 .aider*
